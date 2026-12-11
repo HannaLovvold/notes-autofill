@@ -1,0 +1,35 @@
+/* AI Creator's Notes Autofill */
+
+.notes-autofill-icon {
+    cursor: pointer;
+    margin-left: 8px;
+    color: var(--SmartThemeQuoteColor);
+    font-size: 0.9em;
+}
+
+.notes-autofill-icon:hover {
+    color: var(--SmartThemeBodyColor);
+    filter: drop-shadow(0 0 2px var(--SmartThemeQuoteColor));
+}
+
+.notes-autofill-icon.notes-autofill-busy {
+    pointer-events: none;
+    opacity: 0.6;
+}
+
+.notes-autofill-settings .notes-autofill-buttons {
+    display: flex;
+    gap: 10px;
+    margin: 8px 0;
+}
+
+.notes-autofill-settings .notes-autofill-busy {
+    opacity: 0.6;
+    pointer-events: none;
+}
+
+.notes-autofill-settings .notes-autofill-hint {
+    font-size: 0.85em;
+    opacity: 0.8;
+    margin-top: 4px;
+}
